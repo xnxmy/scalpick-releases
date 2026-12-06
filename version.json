@@ -1,5 +1,5 @@
 {
-  "version": "1.17.64",
-  "url": "https://github.com/xnxmy/scalpick-releases/releases/download/v1.17.64/Scalpick-win64.zip",
-  "notes": "часы: убрал ускорение хода и рывки секунд, синхронизация времени стала точнее и не дергает часы во время отсчета"
+  "version": "1.17.65",
+  "url": "https://github.com/xnxmy/scalpick-releases/releases/download/v1.17.65/Scalpick-win64.zip",
+  "notes": "алерты больше не выключаются при сбое сервера лицензий; добавил подсветку карточек алертов с выбором цвета и метку акций"
 }
