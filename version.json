@@ -1,5 +1,5 @@
 {
-  "version": "1.17.65",
-  "url": "https://github.com/xnxmy/scalpick-releases/releases/download/v1.17.65/Scalpick-win64.zip",
-  "notes": "алерты больше не выключаются при сбое сервера лицензий; добавил подсветку карточек алертов с выбором цвета и метку акций"
+    "url":  "https://github.com/xnxmy/scalpick-releases/releases/download/v1.17.66/Scalpick-win64.zip",
+    "version":  "1.17.66",
+    "notes":  "Vataga теперь у всех (по умолчанию привязка «Скринер», как было), цветные группы Vataga, проверка занятых хоткеев, вид фона алертов, проксисвязка больше не пишет «нет доступа в интернет» на рабочих серверах"
 }
