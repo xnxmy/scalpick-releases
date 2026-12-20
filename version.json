@@ -1,5 +1,5 @@
 {
-  "version": "1.17.69",
-  "url": "https://github.com/xnxmy/scalpick-releases/releases/download/v1.17.69/Scalpick-win64.zip",
-  "notes": "запись сделок: можно выбрать способ записи. стандарт - как раньше, ноутбук - для ноутбуков с встроенной и дискретной видеокартой, если запись грузит пк"
+  "version": "1.17.70",
+  "url": "https://github.com/xnxmy/scalpick-releases/releases/download/v1.17.70/Scalpick-win64.zip",
+  "notes": "запись сделок: способ ноутбук переделан, теперь пишет через дискретную видеокарту и не тормозит окна. в логи записи добавлены данные о видеокартах и нагрузке"
 }
