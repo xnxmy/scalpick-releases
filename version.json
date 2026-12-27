@@ -1,5 +1,5 @@
 {
-  "version": "1.17.71",
-  "url": "https://github.com/xnxmy/scalpick-releases/releases/download/v1.17.71/Scalpick-win64.zip",
-  "notes": "запись сделок: после блокировки экрана запись больше не переходит на медленный способ через процессор и не грузит пк"
+  "version": "1.17.72",
+  "url": "https://github.com/xnxmy/scalpick-releases/releases/download/v1.17.72/Scalpick-win64.zip",
+  "notes": "тикер из алертов копируется без usdt и usdc, в терминалы уходит как раньше"
 }
