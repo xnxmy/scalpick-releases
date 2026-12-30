@@ -1,5 +1,5 @@
 {
-  "version": "1.17.73",
-  "url": "https://github.com/xnxmy/scalpick-releases/releases/download/v1.17.73/Scalpick-win64.zip",
-  "notes": "часы идут точно по мировому времени и не зависят от времени windows, в настройках часов видна точность и есть тоггл старого способа синхронизации"
+  "version": "1.17.74",
+  "url": "https://github.com/xnxmy/scalpick-releases/releases/download/v1.17.74/Scalpick-win64.zip",
+  "notes": "виджет в панели скринера больше не скачет в размере при каждом алерте"
 }
